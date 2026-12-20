@@ -3,7 +3,7 @@
 Plugin Name: Stapleport Tips
 Plugin URI: https://github.com/ZWJKFLC/yourls-stapleport
 Description: Share a fixed USD or EUR tip page on your short domain.
-Version: 1.0.0
+Version: 1.0.1
 Author: Stapleport
 Author URI: https://stapleport.com
 */
